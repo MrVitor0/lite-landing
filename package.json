@@ -1,0 +1,37 @@
+{
+  "name": "lite-landing",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "vitest run",
+    "og": "node --experimental-strip-types scripts/og-images.mjs",
+    "images": "scripts/optimize-images.sh",
+    "notify:test": "node --env-file=.env node_modules/vitest/vitest.mjs run tests/whatsmiau.live.ts",
+    "check": "pnpm lint && tsc --noEmit && pnpm test"
+  },
+  "dependencies": {
+    "firebase-admin": "14.5.1",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5",
+    "vitest": "^5.1.2"
+  },
+  "packageManager": "pnpm@12.15.0",
+  "description": "Template de landing page leve e otimizada para vendas: Next.js 16, CTA direto no WhatsApp, Himetrica, Meta Pixel + Conversions API.",
+  "license": "MIT"
+}

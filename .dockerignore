@@ -1,0 +1,7 @@
+node_modules
+.next
+data
+design
+.git
+.env*
+!.env.example
